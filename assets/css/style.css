@@ -203,6 +203,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.08; margin: 0;
 .game--blast::before { background: radial-gradient(500px 360px at 15% 50%, rgba(139, 92, 246, 0.35), transparent 70%); }
 .game--forest::before { background: radial-gradient(500px 360px at 85% 50%, rgba(61, 220, 132, 0.22), transparent 70%); }
 .game--rise::before { background: radial-gradient(500px 360px at 15% 50%, rgba(242, 193, 78, 0.24), transparent 70%); }
+.game--globe::before { background: radial-gradient(500px 360px at 85% 50%, rgba(56, 182, 255, 0.26), transparent 70%); }
 .game--rev .game__art { order: 2; }
 .game__art { position: relative; display: flex; justify-content: center; }
 .game__hero-icon {
